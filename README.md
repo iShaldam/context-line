@@ -32,7 +32,7 @@ handoff.
 
 Needs Python 3 on the system as `python3`, `py -3` or `python` (stdlib only,
 no packages). Without one the hooks stay silent instead of erroring. Tested
-on Claude Code 2.1.317.
+on Claude Code 2.1.329.
 
 ## try it now
 
