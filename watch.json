@@ -1,11 +1,11 @@
 {
-  "changelog": "2.1.334",
+  "changelog": "2.1.341",
   "sections": {
-    "Common input fields": "a9559bee0baf6abd",
-    "JSON output": "e7c42f81a59898bd",
+    "Common input fields": "168eab66d2670fe4",
+    "JSON output": "83b3e11fb823bdab",
     "UserPromptSubmit": "6d0131a6e8357097",
     "PostToolBatch": "4f9e6d79149103d5",
     "PreCompact": "e06913ad34864fbc",
-    "SessionStart": "f0da883df5727234"
+    "SessionStart": "86e620e48e24ed24"
   }
 }
